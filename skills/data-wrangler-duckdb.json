@@ -1,0 +1,17 @@
+{
+  "id": "data-wrangler-duckdb",
+  "name": "Zero-OOM Analytical Wrangling (DuckDB + Polars)",
+  "recommendedModel": "WormGPT-6.5-Turbo",
+  "triggers": [
+    "duckdb",
+    "polars",
+    "parquet",
+    "million rows",
+    "etl"
+  ],
+  "steps": [
+    "Inspect schemas and row counts lazily without loading raw CSV/Parquet files into RAM.",
+    "Use duckdb.sql(...) or polars.scan_parquet(...).filter(...).collect() for predicate pushdown.",
+    "Output compact summary tables and export cleaned Parquet artifacts."
+  ]
+}

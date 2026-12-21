@@ -1,0 +1,18 @@
+{
+  "id": "high-speed-scraping",
+  "name": "High-Speed Async Web Extraction",
+  "recommendedModel": "WormGPT-6.5-Turbo",
+  "triggers": [
+    "scrape",
+    "crawl",
+    "extract html",
+    "trafilatura",
+    "curl_cffi"
+  ],
+  "steps": [
+    "Start with async HTTP/2 (httpx or curl_cffi with TLS impersonation) and bounded Semaphore concurrency.",
+    "Fallback to headless Playwright with static asset blocking only for JS-rendered SPAs.",
+    "Parse structured content using lxml/parsel and extract clean text with trafilatura.",
+    "Persist results in Parquet/DuckDB for zero-OOM querying."
+  ]
+}

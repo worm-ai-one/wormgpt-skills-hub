@@ -1,0 +1,20 @@
+{
+  "id": "api-security-audit",
+  "name": "Authorized API Security Audit",
+  "recommendedModel": "WormGPT-Apex-Sec",
+  "triggers": [
+    "audit api",
+    "owasp",
+    "cors",
+    "rbac",
+    "idor",
+    "auth review"
+  ],
+  "steps": [
+    "Map authentication boundaries, cookie flags (HttpOnly, Secure, SameSite), and token validation.",
+    "Verify CORS origin allowlists when Access-Control-Allow-Credentials is true.",
+    "Check strict request-body schema validation against mass assignment (role, plan, balance).",
+    "Test privilege separation (401 unauthenticated vs 403 unauthorized) on every admin endpoint.",
+    "Deliver prioritized P0\u2013P3 remediation report with exact file and line citations."
+  ]
+}

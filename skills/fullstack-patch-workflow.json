@@ -1,0 +1,18 @@
+{
+  "id": "fullstack-patch-workflow",
+  "name": "Surgical Full-Stack Patch & Verification",
+  "recommendedModel": "WormGPT-Pro-Thinking",
+  "triggers": [
+    "fix bug",
+    "patch",
+    "refactor",
+    "debug",
+    "unit test"
+  ],
+  "steps": [
+    "Locate exact root cause using targeted code search and file reads before editing.",
+    "Apply minimal surgical edits without introducing unrelated refactors.",
+    "Add or update unit tests covering the exact regression scenario.",
+    "Run test suite and type-check/build to verify exit code 0 before reporting completion."
+  ]
+}
