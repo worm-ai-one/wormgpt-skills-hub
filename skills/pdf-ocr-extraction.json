@@ -1,0 +1,15 @@
+{
+  "id": "pdf-ocr-extraction",
+  "name": "PDF & OCR Document Extraction",
+  "recommendedModel": "WormGPT-6.5-Turbo",
+  "triggers": [
+    "extract pdf",
+    "ocr",
+    "pymupdf",
+    "tesseract"
+  ],
+  "steps": [
+    "Prefer native text extraction with PyMuPDF before falling back to Tesseract OCR.",
+    "Preserve page numbers, tables, and headings in structured Markdown or JSON."
+  ]
+}

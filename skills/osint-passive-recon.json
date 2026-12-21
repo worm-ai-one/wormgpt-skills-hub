@@ -1,0 +1,16 @@
+{
+  "id": "osint-passive-recon",
+  "name": "Passive OSINT & Asset Inventory",
+  "recommendedModel": "WormGPT-Apex-Sec",
+  "triggers": [
+    "osint",
+    "subdomain enum",
+    "ct logs",
+    "passive recon"
+  ],
+  "steps": [
+    "Collect DNS records, Certificate Transparency entries, and public WHOIS metadata.",
+    "Deduplicate discovered assets and tag active vs stale subdomains.",
+    "Export clean JSON inventory with timestamps and citations."
+  ]
+}

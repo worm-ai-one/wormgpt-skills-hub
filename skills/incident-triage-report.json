@@ -1,0 +1,17 @@
+{
+  "id": "incident-triage-report",
+  "name": "Incident Triage & Root Cause Summary",
+  "recommendedModel": "WormGPT-Pro-Thinking",
+  "triggers": [
+    "incident",
+    "postmortem",
+    "502",
+    "outage",
+    "root cause"
+  ],
+  "steps": [
+    "Verify live health, container logs, memory/CPU pressure, and upstream API statuses.",
+    "Separate confirmed disk/log facts from hypotheses.",
+    "Produce concise timeline, root cause, immediate fix, and preventive action."
+  ]
+}

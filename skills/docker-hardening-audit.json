@@ -1,0 +1,15 @@
+{
+  "id": "docker-hardening-audit",
+  "name": "Container Hardening Review",
+  "recommendedModel": "WormGPT-Apex-Sec",
+  "triggers": [
+    "dockerfile audit",
+    "container hardening",
+    "cap_drop"
+  ],
+  "steps": [
+    "Check non-root USER, read_only rootfs, cap_drop ALL, and no-new-privileges.",
+    "Verify resource limits (memory, cpus, pids_limit) and network isolation.",
+    "Flag exposed sockets or secrets baked into image layers."
+  ]
+}

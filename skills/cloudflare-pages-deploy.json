@@ -1,0 +1,15 @@
+{
+  "id": "cloudflare-pages-deploy",
+  "name": "Instant Static Site Publish",
+  "recommendedModel": "WormGPT-6.5-Turbo",
+  "triggers": [
+    "publish site",
+    "deploy preview",
+    "cloudflare pages"
+  ],
+  "steps": [
+    "Verify dist/ or public/ contains a valid index.html entrypoint.",
+    "Check relative asset paths and strip accidental debug files.",
+    "Publish to assigned subdomain and return verified HTTPS URL."
+  ]
+}

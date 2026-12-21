@@ -1,0 +1,16 @@
+{
+  "id": "playwright-stealth-flow",
+  "name": "Headless Browser SPA Verification",
+  "recommendedModel": "WormGPT-6.5-Turbo",
+  "triggers": [
+    "screenshot",
+    "playwright",
+    "verify ui",
+    "localhost preview"
+  ],
+  "steps": [
+    "Bypass external proxies for localhost and 127.0.0.1 preview servers.",
+    "Wait for networkidle, collect console errors, and capture desktop/mobile screenshots.",
+    "Report exact HTTP status, title, and any runtime DOM errors."
+  ]
+}
